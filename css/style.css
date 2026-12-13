@@ -1,3 +1,7 @@
+html {
+    scroll-behavior: smooth;
+}
+
 body{
     background-color: #a0ae92;
 }
@@ -22,12 +26,13 @@ body{
      padding: 15px 35px;
 }
 
-.banner button {
+.banner-button {
+    display: inline-block;
     background-color: darkgreen;
     color: white;
     padding: 15px 35px;
-    border: none;
-    cursor: pointer;
+    border-radius: 6px;
+    text-decoration: none;
 }
 footer {
     background-color: #123d2a;
