@@ -29,3 +29,33 @@ body{
     border: none;
     cursor: pointer;
 }
+footer {
+    background-color: #123d2a;
+    color: white;
+    text-align: center;
+    padding: 30px 15px;
+    margin-top: 40px;
+}
+
+footer h2 {
+    margin-bottom: 10px;
+}
+
+.footer-links {
+    margin: 20px;
+}
+
+.footer-links a {
+    color: #d8e8d8;
+    text-decoration: none;
+    margin: 0 12px;
+}
+
+.footer-links a:hover {
+    color: white;
+}
+
+.copy {
+    font-size: 13px;
+    color: #b5c9ba;
+}
